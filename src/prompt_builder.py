@@ -3,7 +3,6 @@ from src.domain_rules import DOMAIN_RULES
 
 def build_prompt(
     project_name: str,
-    requirement_id: str,
     domain: str,
     test_depth: str,
     requirement_text: str,
@@ -19,7 +18,6 @@ Return valid JSON only. Do not include markdown.
 
 Required JSON format:
 {{
-  "requirement_id": "{requirement_id}",
   "module": "{project_name}",
   "domain": "{domain}",
   "manual_test_cases": [
